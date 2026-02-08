@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>შესვლა - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1 class="brand-logo">ShopHub</h1>
+                <p class="auth-subtitle">მოგესალმებით უკან</p>
+            </div>
+
+            <form id="loginForm" class="auth-form" novalidate>
+                <div class="form-group">
+                    <label for="username">მომხმარებლის სახელი</label>
+                    <input type="text" id="username" name="username" placeholder="შეიყვანეთ მომხმარებლის სახელი" value="johnd">
+                    <span class="error-message" id="usernameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">პაროლი</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" value="m38rmF$">
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">შესვლა</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>არ გაქვთ ანგარიში? <a href="register.html">რეგისტრაცია</a></p>
+            </div>
+
+            <div class="demo-credentials">
+                <p class="demo-title">დემო მონაცემები:</p>
+                <p>მომხმარებელი: <strong>johnd</strong></p>
+                <p>პაროლი: <strong>m38rmF$</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

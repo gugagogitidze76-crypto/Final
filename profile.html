@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პროფილი - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="products.html" class="nav-logo">ShopHub</a>
+            
+            <div class="nav-menu">
+                <a href="products.html" class="nav-link">პროდუქტები</a>
+                <a href="cart.html" class="nav-link cart-link">
+                    🛒 კალათა
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="nav-link active">პროფილი</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="profile-container">
+                <h1 class="page-title">ჩემი პროფილი</h1>
+
+                <div id="loadingSpinner" class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>იტვირთება...</p>
+                </div>
+
+                <div id="profileCard" class="profile-card" style="display: none;">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <span id="avatarInitials"></span>
+                        </div>
+                        <div class="profile-info-header">
+                            <h2 id="displayName"></h2>
+                            <p id="displayUsername"></p>
+                        </div>
+                    </div>
+
+                    <div class="profile-details">
+                        <div class="detail-group">
+                            <label>სახელი</label>
+                            <input type="text" id="firstName" disabled>
+                        </div>
+                        <div class="detail-group">
+                            <label>გვარი</label>
+                            <input type="text" id="lastName" disabled>
+                        </div>
+                        <div class="detail-group">
+                            <label>ელ. ფოსტა</label>
+                            <input type="email" id="email" disabled>
+                        </div>
+                        <div class="detail-group">
+                            <label>ტელეფონი</label>
+                            <input type="tel" id="phone" disabled>
+                        </div>
+                        <div class="detail-group">
+                            <label>მისამართი</label>
+                            <input type="text" id="address" disabled>
+                        </div>
+                        <div class="detail-group">
+                            <label>ქალაქი</label>
+                            <input type="text" id="city" disabled>
+                        </div>
+                    </div>
+
+                    <div class="profile-actions">
+                        <button class="btn btn-primary" id="editProfileBtn">
+                            პროფილის რედაქტირება
+                        </button>
+                        <button class="btn btn-success" id="saveProfileBtn" style="display: none;">
+                            შენახვა
+                        </button>
+                        <button class="btn btn-secondary" id="cancelEditBtn" style="display: none;">
+                            გაუქმება
+                        </button>
+                        <button class="btn btn-danger" id="logoutBtn">
+                            გასვლა
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>

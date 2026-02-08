@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>პროდუქტები - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="products.html" class="nav-logo">ShopHub</a>
+            
+            <div class="nav-menu">
+                <a href="products.html" class="nav-link active">პროდუქტები</a>
+                <a href="cart.html" class="nav-link cart-link">
+                    🛒 კალათა
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="nav-link">პროფილი</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="page-header">
+                <h1>ყველა პროდუქტი</h1>
+                <div class="filters">
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="all">ყველა კატეგორია</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="loadingSpinner" class="loading-spinner">
+                <div class="spinner"></div>
+                <p>იტვირთება...</p>
+            </div>
+
+            <div id="productsGrid" class="products-grid"></div>
+        </div>
+    </main>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content product-modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+
+            </div>
+        </div>
+    </div>
+
+    <script src="products.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>რეგისტრაცია - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1 class="brand-logo">ShopHub</h1>
+                <p class="auth-subtitle">შექმენით ახალი ანგარიში</p>
+            </div>
+
+            <form id="registerForm" class="auth-form" novalidate>
+                <div class="form-group">
+                    <label for="name">სახელი</label>
+                    <input type="text" id="name" name="name" placeholder="შეიყვანეთ თქვენი სახელი">
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ელ. ფოსტა</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">პაროლი</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••">
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">პაროლის გამეორება</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="••••••••">
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">რეგისტრაცია</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>უკვე გაქვთ ანგარიში? <a href="index.html">შესვლა</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <div class="success-icon">✓</div>
+            <h2>რეგისტრაცია წარმატებით დასრულდა!</h2>
+            <p>კეთილი იყოს თქვენი მობრძანება ShopHub-ში</p>
+            <button class="btn btn-primary" id="modalCloseBtn">გაგრძელება</button>
+        </div>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+</html>

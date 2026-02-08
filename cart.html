@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კალათა - ShopHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="products.html" class="nav-logo">ShopHub</a>
+            
+            <div class="nav-menu">
+                <a href="products.html" class="nav-link">პროდუქტები</a>
+                <a href="cart.html" class="nav-link cart-link active">
+                    🛒 კალათა
+                    <span class="cart-badge" id="cartCount">0</span>
+                </a>
+                <a href="profile.html" class="nav-link">პროფილი</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <h1 class="page-title">თქვენი კალათა</h1>
+
+            <div class="cart-layout">
+                <div class="cart-items" id="cartItems">
+                </div>
+
+                <div class="cart-summary">
+                    <h2>შეკვეთის შეჯამება</h2>
+                    <div class="summary-row">
+                        <span>პროდუქტების რაოდენობა:</span>
+                        <span id="totalItems">0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>სულ ფასი:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row summary-total">
+                        <span>ჯამური თანხა:</span>
+                        <span id="totalPrice">$0.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-full" id="checkoutBtn">
+                        შეკვეთის გაფორმება
+                    </button>
+                    <a href="products.html" class="btn btn-secondary btn-full">
+                        სხვა პროდუქტების ნახვა
+                    </a>
+                </div>
+            </div>
+
+            <div id="emptyCart" class="empty-cart" style="display: none;">
+                <div class="empty-cart-icon">🛒</div>
+                <h2>თქვენი კალათა ცარიელია</h2>
+                <p>დაამატეთ პროდუქტები კალათაში შესყიდვის დასაწყებად</p>
+                <a href="products.html" class="btn btn-primary">პროდუქტების ნახვა</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="cart.js"></script>
+</body>
+</html>
